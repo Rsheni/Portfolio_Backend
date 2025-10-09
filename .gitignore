@@ -1,9 +1,10 @@
-# Visual Studio / Rider
-.vs/
+# User-specific files
 *.suo
 *.user
 *.userosscache
 *.sln.docstates
+.vs/
+.idea/
 
 # Build results
 [Dd]ebug/
@@ -18,8 +19,5 @@ bld/
 [Bb]in/
 [Oo]bj/
 
-# Secrets
+# Secrets Files - VERY IMPORTANT
 appsettings.Development.json
-
-# Rider
-.idea/
