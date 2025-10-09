@@ -1,6 +1,0 @@
-@MyPortfolio.Api_HostAddress = http://localhost:5239
-
-GET {{MyPortfolio.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
